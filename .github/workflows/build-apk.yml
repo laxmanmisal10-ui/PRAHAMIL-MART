@@ -25,7 +25,8 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
 
-      - name: Set up android-actionsd-actions       uses: gradle/actions/setup-gradle@v4
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
 
@@ -48,4 +49,3 @@ jobs:
         with:
           name: PRAHAMIL-MART-APK
           path: extracted/**/app/build/outputs/apk/debug/*.apk
-          
